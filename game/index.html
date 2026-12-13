@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — turn-based tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="fallback">Emberfall Tactics: a turn-based tactics game. Five heroes, three maps,
+  initiative turn order, terrain cover, damage forecasts and combinable abilities.
+  Click a blue tile to move, hover an enemy for the forecast, then Attack, Ability or Wait.
+  Keys: arrows/WASD, Enter, Tab, Space, Esc, H help, M mute.</p>
+</main>
+<script src="src/config.js"></script>
+<script src="src/maps.js"></script>
+<script src="src/rules.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+<script src="src/input.js"></script>
+<script>EF.boot();</script>
+</body>
+</html>
